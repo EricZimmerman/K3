@@ -5,7 +5,7 @@ Klipper config (Kalico) for my Annex K3.
 ## Hardware
 
 - Chube Conduction hotend, 0.5 mm nozzle
-- Sherpa Micro extruder
+- LGX Lite Pro extruder
 - BTT Octopus Pro 1.1 (H723); Watterott TMC5160HV for XY, TMC2240 for everything else
 - Beacon probe (contact), Z tilt, nozzle brush
 - Filament motion and switch sensors
